@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>SafeRoute AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="main">
+
+    <div class="left">
+
+        <h1>SafeRoute AI</h1>
+
+        <p>AI Based Safe Route Recommendation System</p>
+
+        <form method="POST">
+
+            <input type="text"
+            name="source"
+            placeholder="Enter Source"
+            required>
+
+            <input type="text"
+            name="destination"
+            placeholder="Enter Destination"
+            required>
+
+            <button type="submit">
+                Find Safe Route
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
